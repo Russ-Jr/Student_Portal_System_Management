@@ -1,9 +1,7 @@
 <?php
 // Database Configuration for cPanel MySQL
 define('DB_HOST', 'localhost');
-define('DB_USER', 'ndasphilsinc');
-define('DB_PASS', '%aa}gX)ig=Yh');
-define('DB_NAME', 'ndasphilsinc_studentmngt_db');
+
 define('DB_PORT', 3306);
 
 // Application Configuration
